@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aleah cumple 1 año</title>
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(#f8d7e3,#fbeaf1);
+text-align:center;
+color:#6b4e4e;
+}
+
+.container{
+padding:30px 20px;
+max-width:500px;
+margin:auto;
+}
+
+h1{
+font-family:'Sacramento',cursive;
+font-size:60px;
+color:#f48fb1;
+margin-bottom:10px;
+}
+
+.numero{
+font-size:70px;
+color:gold;
+}
+
+.button{
+display:block;
+background:#f8c8dc;
+padding:15px;
+margin:15px auto;
+width:80%;
+border-radius:40px;
+text-decoration:none;
+color:#6b4e4e;
+font-weight:500;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.button:hover{
+transform:scale(1.05);
+}
+
+.countdown{
+font-size:22px;
+margin:20px 0;
+color:#f06292;
+}
+
+.music{
+margin-top:20px;
+}
+
+footer{
+margin-top:30px;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="numero">🎈1🎈</div>
+<h1>Aleah</h1>
+
+<p>
+Con mucha alegría te invitamos a celebrar el primer añito de nuestra princesa Aleah 🎀<br><br>
+Un día mágico lleno de amor, sonrisas y colores entre sol, nubes y arcoíris ☁️🌈
+</p>
+
+<p><strong>📅 Fecha:</strong> Sábado 28 de Marzo<br>
+<strong>⏰ Hora:</strong> 1:00 PM – 6:00 PM<br>
+<strong>📍 Ubicación:</strong> 53 Edison Place, Newark, Nueva Jersey
+</p>
+
+<div class="countdown" id="countdown"></div>
+
+<a class="button" href="https://www.google.com/maps?q=53+Edison+Place+Newark+NJ" target="_blank">
+📍 Ver Ubicación
+</a>
+
+<a class="button" href="https://wa.me/16464174662?text=Hola%20confirmo%20mi%20asistencia%20al%20cumpleaños%20de%20Aleah" target="_blank">
+💚 Confirmar Asistencia
+</a>
+
+<div class="music">
+<p>🎵 Dale play a mi canción favorita</p>
+<iframe width="100%" height="80" 
+src="https://www.youtube.com/embed/?listType=search&list=Niña+Bonita+Dstance+Melissa+Robles" 
+frameborder="0" allow="autoplay"></iframe>
+</div>
+
+<footer>
+🎁 Regalo: Lluvia de sobres
+</footer>
+
+</div>
+
+<script>
+var countDownDate = new Date("March 28, 2026 13:00:00").getTime();
+
+var x = setInterval(function() {
+
+var now = new Date().getTime();
+var distance = countDownDate - now;
+
+var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+document.getElementById("countdown").innerHTML =
+"⏳ Faltan " + days + " días " + hours + " horas "
++ minutes + " minutos " + seconds + " segundos";
+
+if (distance < 0) {
+clearInterval(x);
+document.getElementById("countdown").innerHTML = "¡Hoy es el gran día!";
+}
+}, 1000);
+</script>
+
+</body>
+</html>
